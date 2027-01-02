@@ -84,6 +84,30 @@ button {
   flex-shrink: 0;
 }
 
+.brand-stack {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+  line-height: 1.1;
+}
+
+.brand-logo-img {
+  height: 32px;
+  width: auto;
+  display: block;
+  object-fit: contain;
+}
+
+.brand-dept {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.4px;
+  color: #087f7d;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
 .brand-mark {
   width: 36px;
   height: 36px;
@@ -1139,8 +1163,13 @@ button {
   .brand {
     min-width: 0;
   }
-  .brand img {
-    height: 32px !important;
+  .brand img,
+  .brand-logo-img {
+    height: 26px !important;
+  }
+  .brand-dept {
+    font-size: 9px;
+    letter-spacing: 0.25px;
   }
   .mobile-menu {
     display: inline-flex;

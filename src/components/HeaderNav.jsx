@@ -28,7 +28,12 @@ export const NAV_ITEMS = [
 ];
 
 export function BloomLogo() {
-  return <img src={bloomLifeLogo} alt="BloomLife Hospital" style={{ height: 38, width: "auto", display: "block", objectFit: "contain" }} />;
+  return (
+    <div className="brand-stack">
+      <img src={bloomLifeLogo} alt="BloomLife Hospital" className="brand-logo-img" />
+      <span className="brand-dept">Anaesthesiology Dashboard</span>
+    </div>
+  );
 }
 
 export default function HeaderNav() {
